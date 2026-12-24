@@ -1,0 +1,345 @@
+version: 1
+scope: book
+languages: [en, fa, ar, fr, es, pt, ru, zh, hi, ur, ja, id]
+terms:
+  - source: زیارت آل یاسین
+    kind: title
+    note: "famous visitation prayer addressed to Imam al-Mahdi, subject of this book"
+    render:
+      en: "Ziyarat Al Yasin"
+      fa: "زیارت آل یاسین"
+      ar: "زيارة آل ياسين"
+      fr: "Ziyarat Al Yasin"
+      es: "Ziyarat Al Yasin"
+      pt: "Ziyarat Al Yasin"
+      ru: "Зиярат Аль Ясин"
+      zh: "亚辛家族朝圣辞"
+      hi: "ज़ियारत आले यासीन"
+      ur: "زیارتِ آلِ یاسین"
+      ja: "ズィヤーラト・アール・ヤーシーン"
+      id: "Ziarah Al Yasin"
+
+  - source: آل یاسین
+    kind: name
+    note: "the Family of Ya-Sin, referring to the Ahl al-Bayt"
+    render:
+      en: "Al Yasin"
+      fa: "آل یاسین"
+      ar: "آل ياسين"
+      fr: "Al Yasin"
+      es: "Al Yasin"
+      pt: "Al Yasin"
+      ru: "Аль Ясин"
+      zh: "亚辛家族"
+      hi: "आले यासीन"
+      ur: "آلِ یاسین"
+      ja: "アール・ヤーシーン"
+      id: "Al Yasin"
+
+  - source: میثاق الهی
+    kind: concept
+    note: "the divine covenant, title of the fourth discourse"
+    render:
+      en: "divine covenant"
+      fa: "میثاق الهی"
+      ar: "الميثاق الإلهي"
+      fr: "alliance divine"
+      es: "pacto divino"
+      pt: "aliança divina"
+      ru: "божественный завет"
+      zh: "神圣盟约"
+      hi: "मीसाक़-ए-इलाही"
+      ur: "میثاقِ الٰہی"
+      ja: "神の契約"
+      id: "perjanjian ilahi"
+
+  - source: کودتای سقیفه
+    kind: concept
+    note: "the author's term for the Saqifa succession event after the Prophet's death"
+    render:
+      en: "coup of Saqifa"
+      fa: "کودتای سقیفه"
+      ar: "انقلاب السقيفة"
+      fr: "coup d'État de Saqifa"
+      es: "golpe de Saqifa"
+      pt: "golpe de Saqifa"
+      ru: "переворот в Сакифе"
+      zh: "赛吉法政变"
+      hi: "सक़ीफ़ा का तख़्तापलट"
+      ur: "کودتائے سقیفہ"
+      ja: "サキーファの政変"
+      id: "kudeta Saqifah"
+
+  - source: داعی الله
+    kind: concept
+    note: "lit. Summoner to God, epithet of the Imam in Ziyarat Al Yasin"
+    render:
+      en: "Caller to God"
+      fa: "داعی الله"
+      ar: "داعي الله"
+      fr: "Celui qui appelle à Dieu"
+      es: "el que llama a Dios"
+      pt: "Aquele que chama a Deus"
+      ru: "призывающий к Богу"
+      zh: "召人归主者"
+      hi: "दाई-ए-ख़ुदा"
+      ur: "داعی اللہ"
+      ja: "神への呼び手"
+      id: "penyeru kepada Allah"
+
+  - source: بداء
+    kind: concept
+    note: "Shi'i theological doctrine of divine change of decree in the tablet of effacement and affirmation"
+    render:
+      en: "bada"
+      fa: "بداء"
+      ar: "البداء"
+      fr: "bada"
+      es: "bada"
+      pt: "bada"
+      ru: "бада"
+      zh: "贝达论"
+      hi: "बदा"
+      ur: "بداء"
+      ja: "バダー"
+      id: "bada"
+
+  - source: مثانی
+    kind: concept
+    note: "Qur'anic term al-mathani interpreted in Shi'i hadith in reference to the Imams"
+    render:
+      en: "al-mathani"
+      fa: "مثانی"
+      ar: "المثاني"
+      fr: "al-mathani"
+      es: "al-mathani"
+      pt: "al-mathani"
+      ru: "аль-масани"
+      zh: "重诵章"
+      hi: "मसानी"
+      ur: "مثانی"
+      ja: "アル＝マサーニー"
+      id: "al-matsani"
+
+  - source: ترجمان
+    kind: concept
+    note: "interpreter or expositor of God's revelation, applied to the Imam"
+    render:
+      en: "interpreter"
+      fa: "ترجمان"
+      ar: "ترجمان"
+      fr: "interprète"
+      es: "intérprete"
+      pt: "intérprete"
+      ru: "толкователь"
+      zh: "阐释者"
+      hi: "तर्जुमान"
+      ur: "ترجمان"
+      ja: "解釈者"
+      id: "penafsir"
+
+  - source: من عنده علم الکتاب
+    kind: formula
+    note: "Qur'anic phrase 13:43 applied to Imam Ali and the Imams"
+    render:
+      en: "he who possesses knowledge of the Book"
+      fa: "من عنده علم الکتاب"
+      ar: "من عنده علم الكتاب"
+      fr: "celui qui détient la science du Livre"
+      es: "quien posee el conocimiento del Libro"
+      pt: "aquele que possui o conhecimento do Livro"
+      ru: "тот, у кого есть знание Писания"
+      zh: "拥有经典知识的人"
+      hi: "मन इन्दहु इल्मुल किताब"
+      ur: "من عندہ علم الکتاب"
+      ja: "啓典の知識を有する者"
+      id: "orang yang memiliki ilmu al-Kitab"
+
+  - source: ارواحنا فداه
+    kind: formula
+    note: "devotional honorific meaning may our souls be sacrificed for him"
+    render:
+      en: "may our souls be his ransom"
+      fa: "ارواحنا فداه"
+      ar: "أرواحنا فداه"
+      fr: "que nos âmes lui soient sacrifiées"
+      es: "que nuestras almas sean su rescate"
+      pt: "que nossas almas sejam seu resgate"
+      ru: "да будут наши души выкупом за него"
+      zh: "愿我们的灵魂为他献身"
+      hi: "अर्वाहुना फ़िदाह"
+      ur: "ارواحنا فداہ"
+      ja: "我らの魂がその身代わりとならんことを"
+      id: "semoga jiwa kami menjadi tebusannya"
+
+  - source: سیدحسین حسینی
+    kind: name
+    note: "author of Negahi be Mehrabantarin, frequently cited in this book"
+    render:
+      en: "Sayyid Husayn Husayni"
+      fa: "سید حسین حسینی"
+      ar: "السيد حسين الحسيني"
+      fr: "Sayyid Husayn Husayni"
+      es: "Sayyid Husayn Husayni"
+      pt: "Sayyid Husayn Husayni"
+      ru: "Сайид Хусейн Хусейни"
+      zh: "赛义德·侯赛因·侯赛尼"
+      hi: "सैयद हुसैन हुसैनी"
+      ur: "سید حسین حسینی"
+      ja: "サイイド・フサイン・フサイニー"
+      id: "Sayyid Husain Husaini"
+
+  - source: الحمیری
+    kind: name
+    variants: ["حمیری"]
+    note: "Abu Ja'far Muhammad ibn Ja'far al-Himyari, narrator of Ziyarat Al Yasin"
+    render:
+      en: "al-Himyari"
+      fa: "حمیری"
+      ar: "الحميري"
+      fr: "al-Himyari"
+      es: "al-Himyari"
+      pt: "al-Himyari"
+      ru: "аль-Химьяри"
+      zh: "希姆亚里"
+      hi: "हिमयरी"
+      ur: "حمیری"
+      ja: "アル＝ヒムヤリー"
+      id: "al-Himyari"
+
+  - source: بحارالانوار
+    kind: title
+    variants: ["بحار الانوار", "بحارالأنوار"]
+    note: "encyclopedic hadith compilation by Allama al-Majlisi"
+    render:
+      en: "Bihar al-Anwar"
+      fa: "بحارالانوار"
+      ar: "بحار الأنوار"
+      fr: "Bihar al-Anwar"
+      es: "Bihar al-Anwar"
+      pt: "Bihar al-Anwar"
+      ru: "Бихар аль-анвар"
+      zh: "光明之海"
+      hi: "बिहार अल-अनवार"
+      ur: "بحار الانوار"
+      ja: "ビハール・アル＝アンワール"
+      id: "Bihar al-Anwar"
+
+  - source: الکافی
+    kind: title
+    note: "foundational Twelver hadith collection by Shaykh al-Kulayni"
+    render:
+      en: "al-Kafi"
+      fa: "الکافی"
+      ar: "الكافي"
+      fr: "al-Kafi"
+      es: "al-Kafi"
+      pt: "al-Kafi"
+      ru: "аль-Кафи"
+      zh: "足本圣训经"
+      hi: "अल-काफ़ी"
+      ur: "الکافی"
+      ja: "アル＝カーフィー"
+      id: "al-Kafi"
+
+  - source: مستدرک الوسائل
+    kind: title
+    note: "hadith compilation supplementing Wasa'il al-Shi'a by Muhaddith Nuri"
+    render:
+      en: "Mustadrak al-Wasa'il"
+      fa: "مستدرک الوسائل"
+      ar: "مستدرك الوسائل"
+      fr: "Mustadrak al-Wasa'il"
+      es: "Mustadrak al-Wasa'il"
+      pt: "Mustadrak al-Wasa'il"
+      ru: "Мустадрак аль-васаиль"
+      zh: "途径补编"
+      hi: "मुस्तदरकुल वसाइल"
+      ur: "مستدرک الوسائل"
+      ja: "ムスタドラク・アル＝ワサーイル"
+      id: "Mustadrak al-Wasa'il"
+
+  - source: منتخب الاثر
+    kind: title
+    note: "work on Imam al-Mahdi by Ayatollah Lutfullah Safi Golpayegani"
+    render:
+      en: "Muntakhab al-Athar"
+      fa: "منتخب الاثر"
+      ar: "منتخب الأثر"
+      fr: "Muntakhab al-Athar"
+      es: "Muntakhab al-Athar"
+      pt: "Muntakhab al-Athar"
+      ru: "Мунтахаб аль-асар"
+      zh: "传述精选"
+      hi: "मुंतख़बुल असर"
+      ur: "منتخب الاثر"
+      ja: "ムンタハブ・アル＝アサル"
+      id: "Muntakhab al-Atsar"
+
+  - source: ینابیع المودة
+    kind: title
+    note: "work on the virtues of the Ahl al-Bayt by Sulayman al-Qunduzi"
+    render:
+      en: "Yanabi' al-Mawadda"
+      fa: "ینابیع المودة"
+      ar: "ينابيع المودة"
+      fr: "Yanabi' al-Mawadda"
+      es: "Yanabi' al-Mawadda"
+      pt: "Yanabi' al-Mawadda"
+      ru: "Янаби аль-мавадда"
+      zh: "友爱之泉"
+      hi: "यनाबीउल मवद्दा"
+      ur: "ینابیع المودۃ"
+      ja: "ヤナービーウ・アル＝マワッダ"
+      id: "Yanabi' al-Mawaddah"
+
+  - source: مفاتیح الجنان
+    kind: title
+    note: "devotional compendium compiled by Shaykh Abbas Qummi"
+    render:
+      en: "Mafatih al-Jinan"
+      fa: "مفاتیح الجنان"
+      ar: "مفاتيح الجنان"
+      fr: "Mafatih al-Jinan"
+      es: "Mafatih al-Jinan"
+      pt: "Mafatih al-Jinan"
+      ru: "Мафатих аль-джинан"
+      zh: "天堂之钥"
+      hi: "मफ़ातीहुल जिनान"
+      ur: "مفاتیح الجنان"
+      ja: "マファーティーフ・アル＝ジナーン"
+      id: "Mafatih al-Jinan"
+
+  - source: مصباح الشریعة
+    kind: title
+    note: "spiritual manual attributed to Imam Ja'far al-Sadiq"
+    render:
+      en: "Misbah al-Shari'a"
+      fa: "مصباح الشریعة"
+      ar: "مصباح الشريعة"
+      fr: "Misbah al-Shari'a"
+      es: "Misbah al-Shari'a"
+      pt: "Misbah al-Shari'a"
+      ru: "Мисбах аш-шариа"
+      zh: "教法明灯"
+      hi: "मिस्बाहुश शरीआ"
+      ur: "مصباح الشریعہ"
+      ja: "ミスバーフ・アッ＝シャリーア"
+      id: "Misbah al-Syari'ah"
+
+  - source: کامل الزیارات
+    kind: title
+    note: "classical ziyarat collection by Ibn Qulawayh"
+    render:
+      en: "Kamil al-Ziyarat"
+      fa: "کامل الزیارات"
+      ar: "كامل الزيارات"
+      fr: "Kamil al-Ziyarat"
+      es: "Kamil al-Ziyarat"
+      pt: "Kamil al-Ziyarat"
+      ru: "Камиль аз-зиярат"
+      zh: "朝圣大全"
+      hi: "कामिलुज़ ज़ियारात"
+      ur: "کامل الزیارات"
+      ja: "カーミル・アッ＝ズィヤーラート"
+      id: "Kamil al-Ziyarat"
