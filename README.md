@@ -32,16 +32,44 @@ It is **not** approval of the content, a recommendation to believe or act on it,
 | Paragraphs | 2,040 |
 | Footnote references | 107 |
 | Words | 40,165 |
-| Languages in this repository | `fa` |
+| Languages in this repository | `ar`, `en`, `es`, `fa`, `fr`, `hi`, `id`, `ja`, `pt`, `ru`, `ur`, `zh` |
 
 Numbers are counted from `content/fa/book.json`, the single source of truth for every build.
+
+## Translations
+
+- `ar` (Arabic) — on branch `lang/ar`
+- `en` (English) — on branch `main`
+- `es` (Spanish) — on branch `lang/es`
+- `fr` (French) — on branch `lang/fr`
+- `hi` (Hindi) — on branch `lang/hi`
+- `id` (Indonesian) — on branch `lang/id`
+- `ja` (Japanese) — on branch `lang/ja`
+- `pt` (Portuguese) — on branch `lang/pt`
+- `ru` (Russian) — on branch `lang/ru`
+- `ur` (Urdu) — on branch `lang/ur`
+- `zh` (Chinese) — on branch `lang/zh`
+
+Languages that are not translated yet appear on the site as an explicit "not translated yet" page rather than falling back to the source text.
 
 ## Downloads
 
 Pre-built binaries are published to GitHub Releases ([`latest-exports`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest)):
 
-- **EPUB 3:** [`marifat-imam-ziyarat-al-yasin-fa.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-fa.epub)
-- **Print PDF:** [`marifat-imam-ziyarat-al-yasin-fa.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-fa.pdf)
+| Lang | EPUB 3 | Print PDF | Read online |
+|---|---|---|---|
+| `fa` (source) | [`marifat-imam-ziyarat-al-yasin-fa.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-fa.epub) | [`marifat-imam-ziyarat-al-yasin-fa.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-fa.pdf) | [fa](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/fa/) |
+| `en` | [`marifat-imam-ziyarat-al-yasin-en.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-en.epub) | [`marifat-imam-ziyarat-al-yasin-en.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-en.pdf) | [en](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/en/) |
+| `ar` | [`marifat-imam-ziyarat-al-yasin-ar.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-ar.epub) | [`marifat-imam-ziyarat-al-yasin-ar.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-ar.pdf) | [ar](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/ar/) |
+| `ur` | [`marifat-imam-ziyarat-al-yasin-ur.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-ur.epub) | [`marifat-imam-ziyarat-al-yasin-ur.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-ur.pdf) | [ur](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/ur/) |
+| `fr` | [`marifat-imam-ziyarat-al-yasin-fr.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-fr.epub) | [`marifat-imam-ziyarat-al-yasin-fr.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-fr.pdf) | [fr](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/fr/) |
+| `es` | [`marifat-imam-ziyarat-al-yasin-es.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-es.epub) | [`marifat-imam-ziyarat-al-yasin-es.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-es.pdf) | [es](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/es/) |
+| `pt` | [`marifat-imam-ziyarat-al-yasin-pt.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-pt.epub) | [`marifat-imam-ziyarat-al-yasin-pt.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-pt.pdf) | [pt](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/pt/) |
+| `ru` | [`marifat-imam-ziyarat-al-yasin-ru.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-ru.epub) | [`marifat-imam-ziyarat-al-yasin-ru.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-ru.pdf) | [ru](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/ru/) |
+| `zh` | [`marifat-imam-ziyarat-al-yasin-zh.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-zh.epub) | [`marifat-imam-ziyarat-al-yasin-zh.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-zh.pdf) | [zh](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/zh/) |
+| `hi` | [`marifat-imam-ziyarat-al-yasin-hi.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-hi.epub) | [`marifat-imam-ziyarat-al-yasin-hi.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-hi.pdf) | [hi](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/hi/) |
+| `ja` | [`marifat-imam-ziyarat-al-yasin-ja.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-ja.epub) | [`marifat-imam-ziyarat-al-yasin-ja.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-ja.pdf) | [ja](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/ja/) |
+| `id` | [`marifat-imam-ziyarat-al-yasin-id.epub`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-id.epub) | [`marifat-imam-ziyarat-al-yasin-id.pdf`](https://github.com/OpenShiaLib/marifat-imam-ziyarat-al-yasin/releases/latest/download/marifat-imam-ziyarat-al-yasin-id.pdf) | [id](https://OpenShiaLib.github.io/marifat-imam-ziyarat-al-yasin/id/) |
 
 ## Builds
 
